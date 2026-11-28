@@ -14,7 +14,7 @@
 
 ---
 
-## 🧐 Sobre mí
+## 🧐 Sobre mí.
 
 - 🔭 Trabajando actualmente en **proyectos interesantes** (mira abajo)
 - 🌱 Me gusta aprender cosas nuevas: web, móvil, sistemas embebidos e ingeniería inversa
